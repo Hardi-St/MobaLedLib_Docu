@@ -103,6 +103,26 @@
     "desc_filename": "PicoServo-Tiny-V1.0.desc"
   },
   {
+    "name": "Pico2x3-Tiny",
+    "version": "1.2",
+    "license": "BSL-1.1-or-later",
+    "platform": "MLL512V1",
+    "DE": {
+      "short": "ATTiny kompatibles 3-fach Sound und 3-fach Servomodul",
+      "detail": "Steuert drei Soundmodule und drei Servos mit einer PicoSoundServo 512 Platine. Das Protokoll ist kompatibel zur ATTiny Version."
+    },
+    "EN": {
+      "short": "ATTiny-compatible 3-channel sound and 3-channel servo module",
+      "detail": "Controls three sound modules and three servos using a PicoSoundServo 512 board. The protocol is compatible with the ATTiny version."
+    },
+    "NL": {
+      "short": "ATTiny-compatibele module met 3 geluidsmodules en 3 servomotoren",
+      "detail": "Bestuurt drie geluidsmodules en drie servomotoren met een PicoSoundServo 512-printplaat. Het protocol is compatibel met de ATTiny-versie."
+    },
+    "zip_path": "512v1/Pico2x3-Tiny-V1.2.zip",
+    "desc_filename": "Pico2x3-Tiny-V1.2.desc"
+  },
+  {
     "name": "Blink",
     "version": "1.0",
     "license": "LGPL-2.1-or-later",
@@ -121,46 +141,6 @@
     },
     "zip_path": "512v1/Blink-V1.0.zip",
     "desc_filename": "Blink-V1.0.desc"
-  },
-  {
-    "name": "PicoServo-Tiny",
-    "version": "1.1",
-    "license": "BSL-1.1-or-later",
-    "platform": "MLL512V1",
-    "DE": {
-      "short": "ATTiny kompatibles 6-fach Servomodul",
-      "detail": "Steuert bis zu sechs Servos mit einer PicoSoundServo 512 Platine. Das Protokoll ist kompatibel zur ATTiny Version."
-    },
-    "EN": {
-      "short": "ATTiny-compatible 6-channel servo module",
-      "detail": "Controls up to six servos with a PicoSoundServo 512 board. The protocol is compatible with the ATTiny version."
-    },
-    "NL": {
-      "short": "ATTiny-compatibele 6-kanaals servomodule",
-      "detail": "Bestuurt maximaal zes servo's met een PicoSoundServo 512-kaart. Het protocol is compatibel met de ATTiny-versie."
-    },
-    "zip_path": "512v1/PicoServo-Tiny-V1.1.zip",
-    "desc_filename": "PicoServo-Tiny-V1.1.desc"
-  },
-  {
-    "name": "Pico2x3-Tiny",
-    "version": "1.1",
-    "license": "BSL-1.1-or-later",
-    "platform": "MLL512V1",
-    "DE": {
-      "short": "ATTiny kompatibles 3-fach Sound und 3-fach Servomodul",
-      "detail": "Steuert drei Soundmodule und drei Servos mit einer PicoSoundServo 512 Platine. Das Protokoll ist kompatibel zur ATTiny Version."
-    },
-    "EN": {
-      "short": "ATTiny-compatible 3-channel sound and 3-channel servo module",
-      "detail": "Controls three sound modules and three servos using a PicoSoundServo 512 board. The protocol is compatible with the ATTiny version."
-    },
-    "NL": {
-      "short": "ATTiny-compatibele module met 3 geluidsmodules en 3 servomotoren",
-      "detail": "Bestuurt drie geluidsmodules en drie servomotoren met een PicoSoundServo 512-printplaat. Het protocol is compatibel met de ATTiny-versie."
-    },
-    "zip_path": "512v1/Pico2x3-Tiny-V1.1.zip",
-    "desc_filename": "Pico2x3-Tiny-V1.1.desc"
   },
   {
     "name": "Pico2x3-Tiny",
@@ -241,5 +221,25 @@
     },
     "zip_path": "512v1/PicoSound-Tiny-V0.4.zip",
     "desc_filename": "PicoSound-Tiny-V0.4.desc"
+  },
+  {
+    "name": "PicoServo-Tiny",
+    "version": "1.2",
+    "license": "BSL-1.1-or-later",
+    "platform": "MLL512V1",
+    "DE": {
+      "short": "ATTiny kompatibles 6-fach Servomodul",
+      "detail": "Steuert bis zu sechs Servos mit einer PicoSoundServo 512 Platine. Das Protokoll ist kompatibel zur ATTiny Version."
+    },
+    "EN": {
+      "short": "ATTiny-compatible 6-channel servo module",
+      "detail": "Controls up to six servos with a PicoSoundServo 512 board. The protocol is compatible with the ATTiny version."
+    },
+    "NL": {
+      "short": "ATTiny-compatibele 6-kanaals servomodule",
+      "detail": "Bestuurt maximaal zes servo's met een PicoSoundServo 512-kaart. Het protocol is compatibel met de ATTiny-versie."
+    },
+    "zip_path": "512v1/PicoServo-Tiny-V1.2.zip",
+    "desc_filename": "PicoServo-Tiny-V1.2.desc"
   }
 ]
